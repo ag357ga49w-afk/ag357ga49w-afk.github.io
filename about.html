@@ -1,42 +1,53 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <title>Minimal Template</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: "Helvetica Neue", sans-serif;
-      background: #f7f7f7;
-      color: #333;
-    }
-    header {
-      padding: 60px;
-      text-align: center;
-      background: white;
-      border-bottom: 1px solid #eee;
-    }
-    h1 {
-      font-weight: 300;
-      letter-spacing: 2px;
-    }
-    section {
-      max-width: 800px;
-      margin: 60px auto;
-      padding: 20px;
-      background: white;
-      border-radius: 10px;
-      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
-    }
-  </style>
+<meta charset="UTF-8">
+<title>Simple Pop Template</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Noto Sans JP", sans-serif;
+    background: #fdfdfd;
+    color: #333;
+  }
+  header {
+    background: #ff6f91;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: bold;
+  }
+  .container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+  .card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    border-left: 10px solid #ff6f91;
+  }
+</style>
 </head>
 <body>
-  <header>
-    <h1>Minimal Design</h1>
-  </header>
-  <section>
+<header>
+  <h1>Simple Pop</h1>
+</header>
+
+<div class="container">
+  <div class="card">
     <h2>About</h2>
-    <p>ここにテキストを入れてください。</p>
-  </section>
+    <p>ポップでかわいいシンプルテンプレートです。</p>
+  </div>
+</div>
 </body>
 </html>
