@@ -1,14 +1,113 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>はじめてのGitHub Pages</title>
-  <link rel="stylesheet" href="css/clock.css">
-  
+<meta charset="UTF-8">
+<title>Cool Analog Clock</title>
+<style>
+  body {
+    background: #0d0d0d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+  }
+
+  .clock {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #222 40%, #000 100%);
+    box-shadow: 
+      0 0 40px rgba(0,0,0,0.8),
+      inset 0 0 20px rgba(255,255,255,0.1);
+    position: relative;
+  }
+
+  /* ガラス反射 */
+  .clock::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+    pointer-events: none;
+  }
+
+  .center {
+    width: 14px;
+    height: 14px;
+    background: #ff3b3b;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+  }
+
+  .hand {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: bottom;
+    transform: translateX(-50%);
+    border-radius: 4px;
+  }
+
+  .hour {
+    width: 6px;
+    height: 80px;
+    background: #fff;
+  }
+
+  .minute {
+    width: 4px;
+    height: 120px;
+    background: #ccc;
+  }
+
+  .second {
+    width: 2px;
+    height: 140px;
+    background: #ff3b3b;
+    box-shadow: 0 0 12px #ff3b3b;
+  }
+</style>
+</head>
+<body>
+
 <div class="clock">
   <div class="center"></div>
   <div class="hand hour"></div>
   <div class="hand minute"></div>
   <div class="hand second"></div>
 </div>
+
+<script>
+function smoothClock() {
+  const now = new Date();
+
+  const sec = now.getSeconds() + now.getMilliseconds() / 1000;
+  const min = now.getMinutes() + sec / 60;
+  const hr  = now.getHours() + min / 60;
+
+  document.querySelector('.second').style.transform =
+    `translateX(-50%) rotate(${sec * 6}deg)`;
+
+  document.querySelector('.minute').style.transform =
+    `translateX(-50%) rotate(${min * 6}deg)`;
+
+  document.querySelector('.hour').style.transform =
+    `translateX(-50%) rotate(${hr * 30}deg)`;
+
+  requestAnimationFrame(smoothClock);
+}
+
+smoothClock();
+</script>
+
+</body>
+</html>
+
