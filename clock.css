@@ -1,25 +1,4 @@
-.num {
-  position: absolute;
-  color: #ddd;
-  font-size: 22px;
-  font-weight: bold;
-}
 
-.n12 { top: 20px; left: 50%; transform: translateX(-50%); }
-.n3  { right: 20px; top: 50%; transform: translateY(-50%); }
-.n6  { bottom: 20px; left: 50%; transform: translateX(-50%); }
-.n9  { left: 20px; top: 50%; transform: translateY(-50%); }
-
-.clock {
-  border: 10px solid #555;
-  background: radial-gradient(circle, #333 0%, #111 100%);
-}
-
-.clock {
-  box-shadow: 0 0 40px #0ff, inset 0 0 20px #0ff;
-}
-
-.second {
-  background: #0ff;
-  box-shadow: 0 0 20px #0ff;
+h3 {
+  color: #0000aa;
 }
