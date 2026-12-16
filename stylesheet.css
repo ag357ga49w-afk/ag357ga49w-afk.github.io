@@ -1,12 +1,8 @@
-
-
-
-
-.bg-bottom {
-  position: fixed;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;     /* 画面幅いっぱい */
-  height: auto;    /* 比率維持 */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("Ai-2026.png");
+  background-size: cover;        /* 画面全体を埋める */
+  background-position: center;   /* 中央に配置 */
+  background-repeat: no-repeat;  /* 繰り返さない */
 }
