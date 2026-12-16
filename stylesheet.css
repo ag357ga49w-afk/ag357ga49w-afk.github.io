@@ -1,9 +1,17 @@
 h3 {
   color: #0000aa;
 }
+
 body {
-  background-image: url("Ai-2026.png");
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
+  margin: 0;
+  background-color: #0000aa; /* 必要なら背景色 */
+}
+
+.bg-bottom {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;     /* 画面幅いっぱい */
+  height: auto;    /* 比率維持 */
 }
