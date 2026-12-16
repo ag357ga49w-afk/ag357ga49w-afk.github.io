@@ -1,9 +1,6 @@
 
 
-body {
-  margin: 0;
-  background-color: #0000aa; /* 必要なら背景色 */
-}
+
 
 .bg-bottom {
   position: fixed;
