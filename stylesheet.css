@@ -30,20 +30,20 @@ body {
 .hour {
   height: 6px;
   width: 45%;
-  top: calc(50% - 3px);
+  top: calc(50% - 0px);
 }
 /* 分針 */
 .minute {
   height: 4px;
   width: 45%;
-  top: calc(50% - 2px);
+  top: calc(50% - 0px);
 }
 /* 秒針 */
 .second {
   height: 2px;
   width: 45%;
   background: red;
-  top: calc(50% - 1px);
+  top: calc(50% - 0px);
 }
 
 
