@@ -7,14 +7,7 @@ body {
   margin: 0;
 }
 
-.clock {
-  width: 300px;
-  height: 300px;
-  border: 12px solid #333;
-  border-radius: 50%;
-  position: relative;
-  background: white;
-}
+
 
 
 .hand {
@@ -47,6 +40,15 @@ body {
   background: red;
   top: calc(50% - 0px);
   left: 20px; /* ← 右へ移動 */
+}
+.center {
+  width: 14px;
+  height: 14px;
+  background: #333;
+  border-radius: 50%;
+  position: absolute;
+  top: calc(50% - 7px);
+  left: calc(50% - 7px);
 }
 
 
