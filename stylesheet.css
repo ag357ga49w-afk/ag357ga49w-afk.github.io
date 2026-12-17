@@ -22,16 +22,16 @@ body {
 /* 時針 */
 .hour {
   height: 6px;
-  width: 40%;
+  width: 35%;
   top: calc(50% - 0px);
-  left: 15px; /* ← 右へ移動 */
+  left: 0px; /* ← 右へ移動 */
 }
 /* 分針 */
 .minute {
   height: 4px;
   width: 45%;
   top: calc(50% - 0px);
-  left: 15px; /* ← 右へ移動 */
+  left: 0px; /* ← 右へ移動 */
 }
 /* 秒針 */
 .second {
@@ -39,7 +39,7 @@ body {
   width: 45%;
   background: red;
   top: calc(50% - 0px);
-  left: 15px; /* ← 右へ移動 */
+  left: 0px; /* ← 右へ移動 */
 }
 .center {
   width: 14px;
