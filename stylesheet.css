@@ -30,7 +30,7 @@ body {
 .hour {
   height: 6px;
   width: 45%;
-  top: calc(15% - 0px);
+  top: calc(60% - 0px);
 }
 /* 分針 */
 .minute {
