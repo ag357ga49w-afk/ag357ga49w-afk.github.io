@@ -29,7 +29,7 @@ body {
 /* 時針 */
 .hour {
   height: 6px;
-  width: 35%;
+  width: 45%;
   top: calc(50% - 3px);
 }
 /* 分針 */
@@ -41,7 +41,7 @@ body {
 /* 秒針 */
 .second {
   height: 2px;
-  width: 48%;
+  width: 45%;
   background: red;
   top: calc(50% - 1px);
 }
