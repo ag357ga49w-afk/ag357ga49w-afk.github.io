@@ -25,6 +25,7 @@ body {
   width: 35%;
   top: calc(50% - 0px);
   left: 0px; /* ← 右へ移動 */
+  right: 10px;
 }
 /* 分針 */
 .minute {
@@ -32,6 +33,7 @@ body {
   width: 45%;
   top: calc(50% - 0px);
   left: 0px; /* ← 右へ移動 */
+  right: 10px;
 }
 /* 秒針 */
 .second {
@@ -40,6 +42,7 @@ body {
   background: red;
   top: calc(50% - 0px);
   left: 0px; /* ← 右へ移動 */
+  right: 10px;
 }
 .center {
   width: 14px;
