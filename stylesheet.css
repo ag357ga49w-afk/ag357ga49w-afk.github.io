@@ -31,7 +31,7 @@ body {
   height: 6px;
   width: 30%;
   top: calc(50% - 0px);
-  left: 40px; /* ← 右へ移動 */
+  left: 45px; /* ← 右へ移動 */
   right: 0px;
 }
 /* 分針 */
